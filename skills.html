@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - Ali Naeem</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <h2>Ali Naeem</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html" class="active">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </header>
+
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">Professional <span>Skills</span></h2>
+            
+            <!-- Skills Categories -->
+            <div class="skills-categories">
+                <button class="category-btn active" data-category="all">All Skills</button>
+                <button class="category-btn" data-category="oracle">Oracle</button>
+                <button class="category-btn" data-category="database">Database</button>
+                <button class="category-btn" data-category="tools">Tools</button>
+                <button class="category-btn" data-category="web">Web</button>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="skills-grid" id="skillsGrid">
+                <!-- Oracle Skills -->
+                <div class="skill-card" data-category="oracle">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>PL/SQL <span>95%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 95%"></div>
+                        </div>
+                        <p>Stored Procedures, Functions, Packages, Triggers</p>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-category="oracle">
+                    <div class="skill-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>SQL Tuning <span>90%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                        <p>Query Optimization, Indexing, Execution Plans</p>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-category="oracle">
+                    <div class="skill-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>Oracle Forms <span>85%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                        <p>Forms Development, Reports, Triggers</p>
+                    </div>
+                </div>
+
+                <!-- Database Skills -->
+                <div class="skill-card" data-category="database">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>Oracle 19c/21c <span>90%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                        <p>Database Administration, Performance Tuning</p>
+                    </div>
+                </div>
+
+                <!-- Tools Skills -->
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>SQL Developer <span>95%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 95%"></div>
+                        </div>
+                        <p>Oracle SQL Developer, PL/SQL Developer</p>
+                    </div>
+                </div>
+
+                <!-- Web Skills -->
+                <div class="skill-card" data-category="web">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>HTML/CSS <span>75%</span></h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                        <p>Responsive Design, Flexbox, Grid</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skill Stats -->
+            <div class="skill-stats">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="4">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="20">0</h3>
+                    <p>Certifications</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
